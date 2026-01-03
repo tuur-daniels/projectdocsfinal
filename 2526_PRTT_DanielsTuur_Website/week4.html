@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 4 – Prototype | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week4_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <!-- TERUG -->
+      <a
+        href="index.html"
+        class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-violet-300 transition-colors mb-8"
+      >
+        ← Overzicht
+      </a>
+
+      <!-- WEEK INFO -->
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 04</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Prototype</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Uitwerking van de overige schermen en consistentie tussen de ontwerpen.
+        </p>
+      </div>
+
+      <!-- IN-PAGE NAV -->
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-violet-300 transition-colors">Inleiding</a>
+        <a href="#aanpak" class="block text-zinc-300 hover:text-violet-300 transition-colors">Aanpak</a>
+        <a href="#schermen" class="block text-zinc-300 hover:text-violet-300 transition-colors">Schermen</a>
+        <a href="#visuals" class="block text-zinc-300 hover:text-violet-300 transition-colors">Visualisaties</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-violet-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE (JS inject) -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- HOOFDKAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a
+            href="index.html"
+            class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-violet-300 transition-colors"
+          >
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 04</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Prototype</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 4 werkte ik naast het overzichtsscherm ook het perronscherm, het wagonindelingsscherm
+            en een mobiele variant uit. De focus lag op consistentie in layout, typografie en iconen.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-violet-200">
+            <span class="px-2.5 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 uppercase tracking-[0.2em]">
+              Prototype
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 uppercase tracking-[0.2em]">
+              Consistentie
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Na de vorige iteraties gebruikte ik dezelfde basisstijl om de overige schermen uit te werken.
+              Ik hield de informatiehiërarchie gelijk, zodat de reiziger niet telkens opnieuw moest zoeken.
+            </p>
+          </div>
+        </section>
+
+        <!-- AANPAK -->
+        <section id="aanpak" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Aanpak
+          </h2>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-violet-200 mb-1">Wat ik heb vastgelegd</p>
+              <p class="text-sm text-zinc-200">
+                • vaste plaats voor tijd, perron en status<br>
+                • vaste stijl voor iconen en labels<br>
+                • dezelfde typografische hiërarchie
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-violet-200 mb-1">Wat ik heb getest</p>
+              <p class="text-sm text-zinc-200">
+                • scanbaarheid van belangrijke info<br>
+                • leesbaarheid op afstand<br>
+                • verschil tussen schermtypes zonder verwarring
+              </p>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- SCHERMEN -->
+        <section id="schermen" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Schermen
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Het perronscherm focuste op “volgende treinen” met duidelijke prioriteit voor de eerstvolgende.
+              Het wagonindelingsscherm maakte de verdeling per sector zichtbaar, met pictogrammen voor voorzieningen.
+              De mobiele versie bundelde persoonlijke info en snelle acties (zoals tussenstops en updates).
+            </p>
+          </div>
+        </section>
+
+        <!-- VISUALS -->
+        <section id="beelden" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Beelden
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+            <!-- IMG 1 -->
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week4_IMG.1.jpg"
+                  alt="Week 4 – Perronscherm"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Perronscherm – volgende treinen en statusinformatie.
+              </figcaption>
+            </figure>
+
+            <!-- IMG 2 -->
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week4_IMG.2.jpg"
+                  alt="Week 4 – Wagonindelingsscherm"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Wagonindelingsscherm – sectoren, wagons en voorzieningen.
+              </figcaption>
+            </figure>
+
+            <!-- IMG 3 -->
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week4_IMG.3.jpg"
+                  alt="Week 4 – Mobiele interface"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Mobiele interface – persoonlijke treininfo en snelle acties.
+              </figcaption>
+            </figure>
+
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Door alle schermtypes in dezelfde stijl uit te werken, werd sneller duidelijk waar de layout nog botste
+              en waar info te veel of te weinig was. Dit gaf richting voor de volgende verfijningen.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week3.html" class="uppercase tracking-[0.25em] hover:text-violet-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week5.html" class="uppercase tracking-[0.25em] hover:text-violet-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER (JS inject) -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

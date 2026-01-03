@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 3 – Mid Fidelity | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week3_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <!-- TERUG -->
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-indigo-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <!-- WEEK INFO -->
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 03</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Mid Fidelity</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Digitalisering van het overzichtsscherm in Figma met focus op visuele hiërarchie en leesbaarheid.
+        </p>
+      </div>
+
+      <!-- PAGINA NAV -->
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-indigo-300 transition-colors">Inleiding</a>
+        <a href="#mid" class="block text-zinc-300 hover:text-indigo-300 transition-colors">Mid-Fidelity Ontwikkeling</a>
+        <a href="#iconen" class="block text-zinc-300 hover:text-indigo-300 transition-colors">Iconen &amp; Typografie</a>
+        <a href="#visuals" class="block text-zinc-300 hover:text-indigo-300 transition-colors">Visualisaties</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-indigo-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE (JS inject) -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- HOOFDKAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-indigo-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 03</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Mid Fidelity</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 3 werd het low-fidelity overzichtsscherm gedigitaliseerd tot een
+            mid-fidelity ontwerp in Figma. De nadruk lag op typografie, kleurgebruik
+            en een duidelijke visuele hiërarchie, met als doel de informatie in één
+            oogopslag leesbaar en begrijpelijk te maken.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-indigo-200">
+            <span class="px-2.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-400/30 uppercase tracking-[0.2em]">
+              Mid Fidelity
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-indigo-500/10 border border-indigo-400/30 uppercase tracking-[0.2em]">
+              Figma
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-6 py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Na de low-fidelity schetsfase werd het tijd om het overzichtsscherm
+              digitaal en consistenter uit te werken. In deze fase bleef de focus
+              liggen op structuur en duidelijkheid, maar werd visuele vormgeving
+              toegevoegd om het scherm dichter bij een realistische stationscontext
+              te brengen.
+            </p>
+          </div>
+        </section>
+
+        <!-- MID-FIDELITY -->
+        <section id="mid" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Mid-Fidelity Ontwikkeling in Figma
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-6 py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Het overzichtsscherm werd gedigitaliseerd in Figma met als doel een
+              visueel realistische weergave te creëren. Kleur, typografie en
+              informatiehiërarchie kwamen centraal te staan, zonder al te focussen
+              op interactieve details of stilistische afwerking.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Een belangrijke ontwerpkeuze was het gebruik van een donkerblauwe
+              achtergrond met witte typografie. Deze keuze sluit aan bij bestaande
+              NMBS-schermen en draagt bij aan een betere leesbaarheid, minder
+              verblinding en een rustiger totaalbeeld in een drukke stationsomgeving.
+            </p>
+          </div>
+        </section>
+
+        <!-- ICONEN & TYPOGRAFIE -->
+        <section id="iconen" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Iconen &amp; Typografie
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-6 py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              In het overzichtsscherm werden iconen en kleuraccenten gebruikt om
+              belangrijke statusinformatie snel herkenbaar te maken. Vertragingen
+              kregen een visuele highlight, terwijl treinen die op tijd reden
+              subtiel groen werden aangeduid.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              De meertaligheid (Nederlands, Frans en Duits) werd geïntegreerd in de
+              kolomtitels, zodat het scherm begrijpelijk blijft voor een breed
+              publiek zonder extra uitleg. Titels en vaste labels werden in
+              hoofdletters geplaatst om de scanbaarheid te verhogen.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Het scherm bleef bewust statisch, zonder animaties of interactieve
+              elementen, om rust en overzicht te bewaren in een publieke omgeving.
+            </p>
+          </div>
+        </section>
+
+        <!-- VISUALS -->
+        <section id="beelden" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Beelden
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+            <!-- IMG 1 -->
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week3_IMG.1.jpg"
+                  alt="Mid-fidelity overzichtsscherm"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Eerste mid-fidelity versie van het overzichtsscherm met donkere
+                achtergrond en witte typografie.
+              </figcaption>
+            </figure>
+
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Week 3 maakte duidelijk hoe sterk visuele keuzes de leesbaarheid en
+              begrijpelijkheid van een scherm beïnvloeden. Door het overzichtsscherm
+              in mid-fidelity uit te werken, werd zichtbaar welke informatie prioriteit
+              moest krijgen en hoe kleur en typografie daarbij ondersteunen.
+            </p>
+
+            <p class="mt-3 text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Deze iteratie vormde een basis voor week 4, waar de ontwerpen
+              verder werden verfijnd richting een eerste echte prototype.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE (BUITEN DE KAART) -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week2.html" class="uppercase tracking-[0.25em] hover:text-indigo-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week4.html" class="uppercase tracking-[0.25em] hover:text-indigo-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER (JS inject) -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

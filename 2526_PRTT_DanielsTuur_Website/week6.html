@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 6–8 – Verfijning | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week6_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP (JS inject) -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-amber-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 06–08</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Verfijning</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Doorontwikkeling van de (fysieke) schermen in Figma en verdere uitwerking van de website.
+        </p>
+      </div>
+
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-amber-300 transition-colors">Inleiding</a>
+        <a href="#feedback" class="block text-zinc-300 hover:text-amber-300 transition-colors">Feedback & keuzes</a>
+        <a href="#schermen" class="block text-zinc-300 hover:text-amber-300 transition-colors">Uitgewerkte schermen</a>
+        <a href="#website" class="block text-zinc-300 hover:text-amber-300 transition-colors">Website & code</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-amber-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE (JS inject) -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- HOOFDKAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-amber-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 06–08</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Verfijning</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 6 tot en met 8 werden de schermen verder uitgewerkt en verfijnd op basis van feedback.
+            De focus lag op detail, consistentie, logische positionering en duidelijke communicatie voor de reiziger.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-amber-200">
+            <span class="px-2.5 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 uppercase tracking-[0.2em]">
+              Verfijning
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-amber-500/10 border border-amber-400/30 uppercase tracking-[0.2em]">
+              Feedback
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Na de uitwerking van alle schermtypes in week 4 en de eerste technische implementatie in week 5,
+              werd in deze fase vooral gefocust op verfijning. De schermen werden kritisch bekeken, aangepast
+              en aangevuld op basis van feedback en eigen inzicht.
+            </p>
+          </div>
+        </section>
+
+        <!-- FEEDBACK -->
+        <section id="feedback" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Feedback &amp; keuzes
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Uit feedback bleek dat de algemene structuur goed zat, maar dat er nog werk was
+              aan detailniveau, (iconen)consistentie en duidelijkheid. Daarom werden elementen herpositioneerd,
+              vertalingen en icoongebruik consequenter toegepast en extra informatiestromen toegevoegd.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Updates en vertragingen kregen een duidelijkere visuele hiërarchie, QR-codes werden logischer geplaatst
+              en meertaligheid (NL / FR / DE) werd logisch toegepast. Deze keuzes waren gericht op snelle en gemakkelijke
+              begrijpbaarheid in een stationscontext. 
+              Ter verduidelijking: QR code op het wagonindelingsscherm wisselt af met eventuele updates. 
+            </p>
+          </div>
+        </section>
+
+        <!-- SCHERMEN -->
+        <section id="beelden" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Beelden
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week6_IMG.1.png"
+                  alt="Overzichtsschermen – verfijnde versies"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Overzichtsschermen – verfijnde structuur, status en meertaligheid.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week6_IMG.2.png"
+                  alt="Perronschermen – verfijnde versies"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Perronschermen – timing, bestemming, updates en wagoninfo duidelijker uitgewerkt.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week6_IMG.3.png"
+                  alt="Wagonindelingsschermen – verfijnde versies"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Wagonindelingsschermen – sectoren, iconen en looprichting consistenter toegepast.
+              </figcaption>
+            </figure>
+
+          </div>
+        </section>
+
+        <!-- WEBSITE -->
+        <section id="website" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Website &amp; code
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Naast het ontwerpproces werd ook verder gewerkt aan de HTML-website waarin de documentatie wordt bijgehouden.
+              De structuur van de site werd lichtjes uitgebreid, de eerste teksten werden geschreven en kleine CSS-aanpassingen werden
+              getest om hiërarchie en consistentie te verbeteren.
+            </p>
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              De weken 6 tot en met 8 stonden in naam van het afronden van het ontwerp van de fysieke navigatieschermen.
+              Door stapsgewijs te werken en feedback consequent toe te passen, groeiden de schermen uit tot een samenhangend en overzichtelijk geheel.
+              In de volgende weken verschoof de aandacht naar de HTML-website.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week5.html" class="uppercase tracking-[0.25em] hover:text-amber-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week9.html" class="uppercase tracking-[0.25em] hover:text-amber-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER (JS inject) -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 10 – Website & Mobile Design | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week10_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-violet-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 10</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Website & Mobile</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Doorontwikkeling van de website en eerste mobiele schermen in Figma.
+        </p>
+      </div>
+
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-violet-300 transition-colors">Inleiding</a>
+        <a href="#website" class="block text-zinc-300 hover:text-violet-300 transition-colors">Website-structuur</a>
+        <a href="#css" class="block text-zinc-300 hover:text-violet-300 transition-colors">CSS-keuzes</a>
+        <a href="#mobile" class="block text-zinc-300 hover:text-violet-300 transition-colors">Mobiele interface</a>
+        <a href="#beelden" class="block text-zinc-300 hover:text-violet-300 transition-colors">Beelden</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-violet-300 transition-colors">Reflectie</a>
+        <a href="#volgende" class="block text-zinc-300 hover:text-violet-300 transition-colors">Mee naar week 11</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- FROSTED KAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-violet-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 10</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Website & Mobile Design</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 10 werd de website verder uitgewerkt en ontstond het concept van de documentatiewebsite.
+            Daarnaast werd een eerste stap gezet in het ontwerp van een mobiele treinapp in Figma.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-violet-200">
+            <span class="px-2.5 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 uppercase tracking-[0.2em]">
+              Website
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 uppercase tracking-[0.2em]">
+              CSS
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-violet-500/10 border border-violet-400/30 uppercase tracking-[0.2em]">
+              Mobile UI
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              In week 10 legde ik de focus op de uitwerking van de HTML-documentatiewebsite: structuur, navigatie
+              en inhoud werden logisch verdeeld over de verschillende pagina’s. Tegelijk startte ik in Figma met
+              de eerste opzet van een mobiele treinapp (los van de fysieke stationsschermen).
+            </p>
+          </div>
+        </section>
+
+        <!-- WEBSITE -->
+        <section id="website" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Website-structuur
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Tijdens deze week kreeg de website haar concept en opbouw. Ik voegde achtergronden toe, maakte de
+              paginahiërarchie duidelijker en verdeelde de inhoud per week op een vaste manier. Door overal dezelfde
+              structuur te gebruiken (sidebar + hoofdkaart + secties), werd de documentatie rustiger en sneller scanbaar.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              De navigatie en inhoud werden consequent op dezelfde plaatsen gezet, zodat je als gebruiker niet telkens
+              opnieuw moet zoeken. Dit maakte de website bruikbaarder als “procesdossier” in plaats van losse pagina’s.
+            </p>
+          </div>
+
+          <!-- CONCREET TOEGEPAST -->
+          <div class="mt-4 rounded-2xl border border-violet-400/25 bg-violet-500/10 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-[11px] uppercase tracking-[0.2em] text-violet-200 mb-2">
+              Concreet toegepast
+            </p>
+            <ul class="text-sm text-zinc-200 leading-relaxed list-disc pl-5 space-y-1">
+              <li>De linkernavigatie vastgezet zodat ze altijd beschikbaar blijft.</li>
+              <li>Per week een eigen achtergrond toegevoegd om pagina’s sneller herkenbaar te maken.</li>
+              <li>Een vaste contentbreedte en spacing aangehouden via één hoofdkaart per week.</li>
+              <li>Inhoud opgesplitst in kleinere kaders (secties) om leesbaarheid te verhogen.</li>
+            </ul>
+          </div>
+        </section>
+
+        <!-- CSS KEUZES -->
+        <section id="css" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            CSS-keuzes
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Tijdens het verder bouwen merkte ik dat niet alles even efficiënt is om uitsluitend met Tailwind te stylen.
+              Voor onderdelen die op elke pagina terugkomen, werd “klassieke” CSS sneller en consistenter dan overal
+              dezelfde utility classes te herhalen.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Daarom gebruikte ik een combinatie: Tailwind voor layout en snelle iteraties, en globale CSS voor vaste
+              componenten en typografie. Dit zorgde voor overzicht in de code en maakte aanpassingen later makkelijker.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Voorbeelden: globale typografie (body en titels), de thumbnail-styling bij beelden, en herbruikbare
+              “kaders” (zoals de week-cards en vaste sectiestyling).
+            </p>
+          </div>
+        </section>
+
+        <!-- MOBILE -->
+        <section id="mobile" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Mobiele interface (Figma)
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Naast de website startte ik met het ontwerp van een mobiele, interactieve treinapp in Figma. In deze fase
+              werkte ik vooral aan layout en huisstijl: een eerste home-scherm ontstond, samen met een basisopzet voor
+              drie extra schermen. Interacties en details kwamen pas later.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Het doel was om eerst een herkenbare structuur te hebben die ik daarna kon verfijnen met flows,
+              microcopy, iconen en states (updates, vertraging, bevestigingen).
+            </p>
+          </div>
+
+          <!-- Waarom mobile anders is -->
+          <div class="mt-4 rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-[11px] uppercase tracking-[0.2em] text-zinc-300 mb-2">
+              Waarom mobile anders is dan stationsschermen
+            </p>
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Een stationsscherm moet in enkele seconden “op afstand” te scannen zijn, met zo weinig mogelijk afleiding
+              en zonder interactie. Een mobiele app wordt dichtbij gebruikt en vraagt net wél om navigatie, persoonlijke
+              keuzes (zoals favorieten) en duidelijke stappen. Daardoor moest de informatie opgebouwd worden als een flow,
+              niet als één statisch overzicht.
+            </p>
+          </div>
+        </section>
+
+        <!-- BEELDEN -->
+        <section id="beelden" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Beelden
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+              <!-- IMG 1 -->
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img
+                    src="public/img/Week10_IMG.1.jpeg"
+                    alt="Week 10 – Website concept"
+                    data-lightbox
+                  />
+                </div>
+                <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                  Eerste uitgewerkte concept van de documentatiewebsite.
+                </figcaption>
+              </figure>
+
+              <!-- IMG 2 -->
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img
+                    src="public/img/Week10_IMG.2.jpg"
+                    alt="Week 10 – Mobiele interface"
+                    data-lightbox
+                  />
+                </div>
+                <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                  Eerste layoutstudie van de mobiele treinapp in Figma.
+                </figcaption>
+              </figure>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Week 10 maakte duidelijk dat een goede balans tussen tools belangrijk is. Door Tailwind en globale CSS te
+              combineren werd de website beheersbaarder. Het starten met de mobiele interface zorgde daarnaast voor een
+              ander perspectief: niet enkel “informatie tonen”, maar ook “een gebruiker begeleiden”.
+            </p>
+          </div>
+        </section>
+
+        <!-- MEE NAAR WEEK 11 -->
+        <section id="volgende">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Mee naar week 11
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Naar week 11 nam ik drie concrete punten mee: (1) de mobiele interface verder uitwerken tot een duidelijke
+              flow met meerdere schermen, (2) interactiviteit toevoegen via een eerste klikbaar prototype in Figma, en
+              (3) testen of de informatie op mobile snel genoeg te begrijpen is met korte usability checks (bv. “vind je
+              volgende trein”, “waar stap je best in”, “wat bij vertraging?”).
+            </p>
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Voor de website wilde ik tegelijk de consistentie verder doortrekken: dezelfde opbouw per week, dezelfde
+              visuele stijl, en CSS alleen toevoegen waar het herbruikbaar en overzichtelijk blijft.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAV -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week9.html" class="uppercase tracking-[0.25em] hover:text-violet-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week11.html" class="uppercase tracking-[0.25em] hover:text-violet-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

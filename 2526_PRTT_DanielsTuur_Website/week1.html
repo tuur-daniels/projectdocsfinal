@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 1 – Intro | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week1_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-emerald-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 01</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Intro</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Eerste low-fidelity wireframes voor de drie stationsschermen.
+        </p>
+      </div>
+
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-emerald-300 transition-colors">Inleiding</a>
+        <a href="#doel" class="block text-zinc-300 hover:text-emerald-300 transition-colors">Doel van de week</a>
+        <a href="#onderzoek" class="block text-zinc-300 hover:text-emerald-300 transition-colors">Eerste onderzoek</a>
+        <a href="#schetsen" class="block text-zinc-300 hover:text-emerald-300 transition-colors">Schetsen / ideeën</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-emerald-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- HOOFDKAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-emerald-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 01</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Intro</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 1 lag de focus op het opzetten van de basisstructuur van de drie
+            stationsschermen: het overzichtsscherm, het perronscherm en het
+            wagonindelingsscherm. Via snelle low-fidelity schetsen verkreeg ik mijn
+            eerste lay-outs en informatiehiërarchie.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-emerald-200">
+            <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/30 uppercase tracking-[0.2em]">
+              Low Fidelity
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-emerald-500/10 border border-emerald-400/30 uppercase tracking-[0.2em]">
+              Basisstructuur
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              In de eerste week werkte ik de basis van de drie hoofdschermen uit:
+              het overzichtsscherm, het perronscherm en het wagonindelingsscherm.
+              Alle wireframes werden met potlood op papier geschetst, zodat ik snel
+              kon variëren in lay-out zonder afgeleid te worden door details of stijl.
+              De focus lag op wat waar moest komen te staan en welke informatie
+              reizigers in één oogopslag moesten kunnen lezen.
+            </p>
+          </div>
+        </section>
+
+        <!-- DOEL VD WEEK -->
+        <section id="doel" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Doel van de week
+          </h2>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-emerald-300 mb-1">Focus</p>
+              <p class="text-sm text-zinc-200">
+                De informatiehiërarchie van de drie schermtypes bepalen: welke gegevens
+                zijn essentieel voor de reiziger, en in welke volgorde moeten ze
+                verschijnen?
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-emerald-300 mb-1">Resultaat</p>
+              <p class="text-sm text-zinc-200">
+                Een eerste set low-fidelity wireframes op papier die de globale indeling
+                tonen van overzichtsscherm, perronscherm en wagonindelingsscherm.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- EERSTE ONDERZOEK -->
+        <section id="onderzoek" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Eerste onderzoek
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              De eerste verkenning gebeurde via krabbels en snelle schetsen. Het
+              overzichtsscherm bevatte onder andere de actuele tijd, aankomsttijden,
+              het eindstation, het perron en de bestemming van de treinen.
+              Het perronscherm toonde onder meer de huidige tijd, de wachttijd tot
+              aankomst, het treinnummer, de bestemming, een QR-code voor extra
+              informatie en een lijst met komende treinen. Het wagonindelingsscherm gaf de verschillende wagonsecties
+              (A, B, C, …) weer, met placeholders voor toiletten en andere
+              voorzieningen.
+            </p>
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Door alles op papier uit te werken, kon ik snel
+              schuiven met posities en groottes van elementen zonder al te veel
+              na te denken over typografie of kleur.
+            </p>
+          </div>
+
+          <div class="rounded-2xl border border-emerald-400/30 bg-emerald-500/10 px-5 sm:px-6 py-4 mt-4">
+            <p class="text-[11px] uppercase tracking-[0.2em] text-emerald-300 mb-1">
+              Belangrijk inzicht
+            </p>
+            <p class="text-sm text-zinc-100 leading-relaxed">
+              De wireframes voelen in deze fase nog rommelig door krabbels en
+              placeholders, maar dat maakt duidelijk hoe belangrijk het is om
+              later heldere typografie en voldoende witruimte te voorzien voor
+              leesbaarheid.
+            </p>
+          </div>
+        </section>
+
+        <!-- IMAGES -->
+        <section id="schetsen" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Beelden
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img src="public/img/Week1_IMG.1.jpg" alt="Low-fidelity iteratie 1" data-lightbox />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Aangepast vertrekscherm met duidelijkere hiërarchie.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img src="public/img/Week1_IMG.2.jpg" alt="Low-fidelity iteratie 2" data-lightbox />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Perronscherm met herwerkte informatie-indeling en iconen.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img src="public/img/Week1_IMG.3.jpg" alt="Low-fidelity iteratie 3" data-lightbox />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Wagonindelingsscherm met verbeterde segmentatie en flow.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img src="public/img/Week1_IMG.4.jpg" alt="Low-fidelity iteratie 4" data-lightbox />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Wagonindelingsscherm met verbeterde segmentatie en flow.
+              </figcaption>
+            </figure>
+
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Week 1 maakte duidelijk hoe belangrijk het was om de juiste informatie
+              op de juiste plek te tonen. Door alles in low fidelity uit te werken,
+              werd snel zichtbaar waar informatie ontbrak, dubbel stond of
+              onlogisch gepositioneerd was.
+            </p>
+            <p class="mt-3 text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Een uitdaging in deze fase was dat de wireframes nog vrij rommelig en
+              schetsmatig oogden, waardoor de leesbaarheid niet optimaal was.
+              Dit vormde meteen een aandachtspunt voor week 2: het verfijnen van
+              de basisstructuur en het consistenter maken van de schermen.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE (BUITEN KAART) -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="index.html" class="uppercase tracking-[0.25em] hover:text-emerald-300 transition-colors">
+          ← Terug naar overzicht
+        </a>
+        <a href="week2.html" class="uppercase tracking-[0.25em] hover:text-emerald-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+    </div>
+  </div>
+
+</body>
+</html>

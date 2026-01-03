@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 5 – Coderen | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week5_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <!-- TERUG -->
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-red-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <!-- WEEK INFO -->
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 05</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Coderen</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Eerste vertaling van Figma naar HTML en CSS.
+        </p>
+      </div>
+
+      <!-- IN-PAGE NAV -->
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-red-300 transition-colors">Inleiding</a>
+        <a href="#doel" class="block text-zinc-300 hover:text-red-300 transition-colors">Doel van de week</a>
+        <a href="#proces" class="block text-zinc-300 hover:text-red-300 transition-colors">Proces</a>
+        <a href="#visuals" class="block text-zinc-300 hover:text-red-300 transition-colors">Visualisaties</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-red-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE (JS inject) -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- HOOFDKAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-red-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 05</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Coderen</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 5 verlegde ik de focus van ontwerpen naar implementatie.
+            Ik zette de eerste stappen om Figma-screens om te zetten naar HTML en CSS,
+            met hulp van ChatGPT als startpunt.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-red-200">
+            <span class="px-2.5 py-1 rounded-full bg-red-500/10 border border-red-400/30 uppercase tracking-[0.2em]">
+              HTML
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-red-500/10 border border-red-400/30 uppercase tracking-[0.2em]">
+              CSS
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-red-500/10 border border-red-400/30 uppercase tracking-[0.2em]">
+              VS Code
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              In week 5 maakte ik de overstap van Figma naar code. Ik probeerde de opbouw van de schermen
+              te vertalen naar HTML-structuur en CSS-styling, zodat de ontwerpen ook als webpagina’s
+              konden bestaan. Dit was de start van het technische deel van het project.
+            </p>
+          </div>
+        </section>
+
+        <!-- DOEL -->
+        <section id="doel" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Doel van de week
+          </h2>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-red-200 mb-1">Focus</p>
+              <p class="text-sm text-zinc-200">
+                Een eerste implementatie maken op basis van de Figma-screens en begrijpen
+                hoe layout en typografie in code worden opgebouwd.
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-red-200 mb-1">Resultaat</p>
+              <p class="text-sm text-zinc-200">
+                Eerste kennismaking met HTML en CSS. Een werkende basis die later verder kon worden uitgebreid
+                met extra pagina’s, navigatie en documentatie.
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- PROCES -->
+        <section id="proces" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Proces
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Ik gebruikte ChatGPT om delen van de Figma-opbouw te vertalen naar HTML en CSS.
+              De gegenereerde code gebruikte ik als startpunt. Daarna paste ik de structuur aan,
+              vereenvoudigde ik classes en verbeterde ik de layout zodat het beter overeenkwam
+              met het ontwerp en logisch bleef in de code.
+            </p>
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Daarnaast heb ik verdergewerkt en aanpassingen gemaakt aan de mid-fidelity schermen in Figma.
+              Op basis van feedback waren hier nog meerdere veranderingen nodig.
+            </p>
+          </div>
+        </section>
+
+        <!-- VISUALS -->
+        <section id="beelden" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Beelden
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img
+                  src="public/img/Week5_IMG.1.jpg"
+                  alt="Week 5 – Eerste code / scherm"
+                  data-lightbox
+                />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Eerste vertaling van het ontwerp naar HTML/CSS (basisstructuur).
+              </figcaption>
+            </figure>
+
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Deze week hielp om te begrijpen hoe een ontwerp vertaald wordt naar opbouw en styling in code.
+              Het werd duidelijk dat AI kan helpen om sneller te starten, maar dat je nog veel moet aanpassen
+              om het onderhoudbaar en consistent te maken.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week4.html" class="uppercase tracking-[0.25em] hover:text-red-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week6.html" class="uppercase tracking-[0.25em] hover:text-red-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER (JS inject) -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

@@ -1,0 +1,237 @@
+/* -----------------------------------
+   2) Fonts (Google Fonts)
+   -> Lato = body tekst
+   -> Proza Libre = titels (h1-h3)
+----------------------------------- */
+
+@import url("https://fonts.googleapis.com/css2?family=Proza+Libre:wght@400;500;600;700&family=Lato:wght@400;700&display=swap");
+
+
+/* -----------------------------------
+   1) Tailwind layers
+----------------------------------- */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* -----------------------------------
+   3) Globale typography CUSTOM CSS
+----------------------------------- */
+body {
+  font-family: "Lato", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+h1, h2, h3 {
+  font-family: "Proza Libre", system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif;
+  font-weight: 600;
+}
+
+/* -----------------------------------
+   4) Kleine herbruikbare componenten
+----------------------------------- */
+@layer components {
+  /* Pagina basis (gebruikt: <body class="week-page">) */
+  .week-page {
+    @apply min-h-screen bg-slate-950 text-slate-100;
+  }
+
+  /* Subtiele hover zoom (gebruikt: class="tilt-card" op je <main>) */
+  .tilt-card {
+    transition: transform 0.25s ease-out, box-shadow 0.25s ease-out;
+    will-change: transform, box-shadow;
+  }
+
+  .tilt-card:hover {
+    transform: scale(1.005);
+    box-shadow: 0 5px 10px rgba(0, 0, 0, 0.18);
+  }
+}
+
+/* -----------------------------------
+   5) Week kleuren (CSS variables)
+   -> gebruikt door JS: style="--week-color: var(--week-01)"
+----------------------------------- */
+:root {
+  --week-01: #34d399;
+  --week-02: #22d3ee;
+  --week-03: #6366f1;
+  --week-04: #8b5cf6;
+  --week-05: #ef4444;
+  --week-06: #f59e0b;
+  --week-07: #ec4899;
+  --week-08: #10b981;
+  --week-09: #3b82f6;
+  --week-10: #a855f7;
+  --week-11: #f97316;
+  --week-12: #14b8a6;
+  --week-13: #d11a1a;
+}
+
+/* -----------------------------------
+   6) Sidebar weken-navigatie (JS inject)
+   -> gebruikt door: <div data-weeks-nav></div>
+----------------------------------- */
+.weeks-nav {
+  margin-top: 2rem;
+  padding-top: 1.25rem;
+  /* Geen border-top -> voorkomt die “witte lijn” */
+}
+
+.weeks-nav__title {
+  font-size: 11px;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: rgb(100 116 139); /* slate-500 */
+  margin-bottom: 0.75rem;
+}
+
+.weeks-nav__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 1rem;
+  row-gap: 0.5rem;
+  font-size: 0.875rem;
+}
+
+.week-link {
+  display: block;
+  color: rgb(148 163 184); /* slate-400 */
+  opacity: 0.85;
+  transition: color 0.2s ease, opacity 0.2s ease;
+  text-decoration: none;
+}
+
+.week-link:hover {
+  color: var(--week-color);
+  opacity: 1;
+}
+
+/* Current week extra zichtbaar */
+.week-link.is-current {
+  color: var(--week-color);
+  opacity: 1;
+  font-weight: 600;
+  position: relative;
+}
+
+.week-link.is-current::before {
+  content: "";
+  position: absolute;
+  left: -10px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 4px;
+  height: 70%;
+  background: var(--week-color);
+  border-radius: 2px;
+}
+
+/* -----------------------------------
+   7) Footer (JS inject)
+   -> gebruikt door: <div data-site-footer></div>
+----------------------------------- */
+.site-footer {
+  margin-top: 2.5rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid rgba(30, 41, 59, 0.7); /* slate-800/70 */
+  font-size: 0.75rem;
+  color: rgb(148 163 184); /* slate-400 */
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+@media (min-width: 640px) {
+  .site-footer {
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+  }
+}
+
+.site-footer__links {
+  display: flex;
+  gap: 1rem;
+}
+
+.site-footer a {
+  text-transform: uppercase;
+  letter-spacing: 0.25em;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: rgb(226 232 240); /* slate-200 */
+}
+
+
+/* -----------------------------------
+   LIGHTBOX (klik om te vergroten)
+----------------------------------- */
+
+.lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: none;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+  background: rgba(0,0,0,.85);
+} /* <-- DEZE ontbrak */
+
+.lightbox.is-open {
+  display: flex;
+}
+
+.lightbox__img {
+  max-width: min(1100px, 92vw);
+  max-height: 86vh;
+  border-radius: 16px;
+  border: 1px solid rgba(51, 65, 85, 0.7); /* slate-700/70 */
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.55);
+}
+
+.lightbox__close {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  font-size: 14px;
+  letter-spacing: 0.25em;
+  text-transform: uppercase;
+  color: rgba(226, 232, 240, 0.9); /* slate-200 */
+  padding: 10px 12px;
+  border-radius: 999px;
+  border: 1px solid rgba(51, 65, 85, 0.7);
+  background: rgba(0,0,0,.85);
+}
+
+.lightbox__close:hover {
+  background: rgba(0,0,0,.85);
+}
+
+
+/* -----------------------------------
+   Afbeelding thumbnails (gelijke grootte)
+----------------------------------- */
+
+.thumb {
+  aspect-ratio: 1 / 1;          /* perfect vierkant */
+  overflow: hidden;
+  border-radius: 16px;
+  cursor: zoom-in;
+}
+
+.thumb img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;            /* crop naar vierkant */
+  display: block;
+  transition: transform 0.25s ease;
+}
+
+.thumb:hover img {
+  transform: scale(1.04);       /* subtiele hover feedback */
+}

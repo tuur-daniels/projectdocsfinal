@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 13 – Finaliseren | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week13_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- NAAM + GROEP -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-[#d11a1a] transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 13</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Finaliseren</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Laatste afwerking van de website en verbeteringen aan de mobiele interface (kerstvakantie).
+        </p>
+      </div>
+
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#html" class="block text-zinc-300 hover:text-[#d11a1a] transition-colors">HTML website</a>
+        <a href="#mobile" class="block text-zinc-300 hover:text-[#d11a1a] transition-colors">Mobiele interface</a>
+        <a href="#beelden" class="block text-zinc-300 hover:text-[#d11a1a] transition-colors">Visualisaties</a>
+        <a href="#resultaat" class="block text-zinc-300 hover:text-[#d11a1a] transition-colors">Eindresultaat</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-[#d11a1a] transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-[#d11a1a] transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 13</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Finaliseren (Week 13 + kerstvakantie)</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 13 (en tijdens de kerstvakantie) werkte ik de laatste details uit voor mijn HTML-documentatiewebsite
+            en verfijnde ik mijn mobiele interface in Figma op basis van tests en feedback.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-[#d11a1a]">
+            <span class="px-2.5 py-1 rounded-full bg-[#d11a1a]/10 border border-[#d11a1a]/30 uppercase tracking-[0.2em]">
+              Afwerking
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-[#d11a1a]/10 border border-[#d11a1a]/30 uppercase tracking-[0.2em]">
+              Consistentie
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-[#d11a1a]/10 border border-[#d11a1a]/30 uppercase tracking-[0.2em]">
+              Testen
+            </span>
+          </div>
+        </header>
+
+        <!-- HTML -->
+        <section id="html" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            HTML website
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              In deze fase werkte ik de website volledig af. Ik voegde extra kleurgebruik toe, integreerde foto’s in de
+              documentatie en maakte het inzoomen op afbeeldingen overal consistent. Ook plaatste ik op elke pagina mijn
+              naam en groep, en voegde ik vaste links toe naar GitHub en Netlify.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Ik zorgde ervoor dat de weeknavigatie op elke pagina aanwezig was (met een eigen kleur per week),
+              personaliseerde het lettertype en het algemene kleurgebruik en vulde de documentatie inhoudelijk verder aan.
+              Bij de uitwerking hield ik rekening met mobiele compatibiliteit door de layout responsive te houden en de
+              leesbaarheid te testen op kleinere schermen.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Als laatste stap paste ik de achtergrondafbeeldingen aan zodat ze beter aansluiten bij de inhoud per week,
+              en werkte ik de hoofdpagina bij zodat die volledig overeenkomt met alle nieuwe weekpagina’s en links.
+            </p>
+          </div>
+        </section>
+
+        <!-- MOBILE -->
+        <section id="mobile" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Mobiele interface (Figma)
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Ik liet een buitenstaander mijn app testen en noteerde waar navigatie en duidelijkheid beter konden.
+              Op basis daarvan paste ik onderdelen aan om de gebruiksvriendelijkheid en de flow tussen schermen te verbeteren.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Concrete voorbeelden: ik wijzigde de titel van <span class="italic">“choose station”</span> naar
+              <span class="italic">“departure station”</span>, en gaf het aankomststation visueel een groen bolletje in
+              plaats van zwart. Dit maakte het verschil tussen vertrek- en aankomstkeuze sneller duidelijk.
+            </p>
+
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Ik bekeek ook een video over app design in Figma en nam standaarden over (zoals consistente iOS-lettergroottes).
+              Daarnaast gebruikte ik een iOS pack uit de Figma Community voor de topbar (tijd/wifi/batterij) en de swipebalk
+              onderaan. Over het algemeen paste ik consistentie toe in layout, spacing, typografie en icongebruik. Ik werkte
+              ook alle nodige pagina’s uit: Home, Favourites, Shopping cart, Tickets en Profile.
+            </p>
+          </div>
+        </section>
+
+        <!-- BEELDEN -->
+        <section id="beelden" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Visualisaties
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+              <!-- 3x website -->
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.1.jpg" alt="Week 13 – Website beeld 1" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.2.jpg" alt="Week 13 – Website beeld 2" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.3.jpg" alt="Week 13 – Website beeld 3" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.5.jpg" alt="Week 13 – Mobile beeld 2" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.6.jpg" alt="Week 13 – Mobile beeld 3" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.7.jpg" alt="Week 13 – Mobile beeld 4" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.8.jpg" alt="Week 13 – Mobile beeld 5" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.9.jpg" alt="Week 13 – Mobile beeld 6" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.10.jpg" alt="Week 13 – Mobile beeld 6" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.11.jpg" alt="Week 13 – Mobile beeld 6" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.12.jpg" alt="Week 13 – Mobile beeld 6" data-lightbox />
+                </div>
+              </figure>
+
+              <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+                <div class="thumb">
+                  <img src="public/img/Week13_IMG.13.jpg" alt="Week 13 – Mobile beeld 6" data-lightbox />
+                </div>
+              </figure>
+
+            </div>
+          </div>
+        </section>
+
+        <!-- RESULTAAT -->
+        <section id="resultaat" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Eindresultaat
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Aan het einde van deze fase was de documentatiewebsite inhoudelijk compleet en technisch afgerond:
+              alle weken stonden in de navigatie, elke pagina bevatte naam/groep, een terugknop naar het overzicht,
+              een footer met GitHub en Netlify, en alle beelden waren toegevoegd met een vaste weergave en inzoomfunctie.
+              De hoofdpagina sloot aan op de structuur van de weekpagina’s en alle styling was consistent doorgetrokken.
+            </p>
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              In deze laatste fase lag de focus op afwerken en consistent maken. Door keuzes vast te leggen (typografie,
+              spacing en componenten) en verbeteringen te baseren op feedback en tests, werd het geheel overzichtelijker
+              en sterker als eindproduct.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAV -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week12.html" class="uppercase tracking-[0.25em] hover:text-[#d11a1a] transition-colors">
+          ← Vorige week
+        </a>
+        <a href="index.html" class="uppercase tracking-[0.25em] hover:text-[#d11a1a] transition-colors">
+          Terug naar overzicht →
+        </a>
+      </div>
+
+      <!-- FOOTER -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

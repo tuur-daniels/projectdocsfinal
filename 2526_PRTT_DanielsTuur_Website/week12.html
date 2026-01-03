@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 12 – Kleine optimalisaties | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week12_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR (NIET in de kaart) -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP (JS inject) -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-teal-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 12</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Kleine optimalisaties</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Kleine aanpassingen aan de documentatiesite en beperkte updates in Figma.
+        </p>
+      </div>
+
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-teal-300 transition-colors">Inleiding</a>
+        <a href="#website" class="block text-zinc-300 hover:text-teal-300 transition-colors">Website</a>
+        <a href="#figma" class="block text-zinc-300 hover:text-teal-300 transition-colors">Figma</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-teal-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE (JS inject) -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- FROSTED KAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-teal-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 12</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Kleine optimalisaties</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 12 kon ik minder tijd vrijmaken voor PRTT door deadlines van andere vakken.
+            Daarom focuste ik op enkele kleine, gerichte aanpassingen aan de documentatiesite
+            en beperkte updates aan de mobiele interface in Figma.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-teal-300">
+            <span class="px-2.5 py-1 rounded-full bg-teal-500/10 border border-teal-400/30 uppercase tracking-[0.2em]">
+              Consistentie
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-teal-500/10 border border-teal-400/30 uppercase tracking-[0.2em]">
+              Kleine updates
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              De focus lag deze week niet op grote nieuwe stappen, maar op het netjes houden
+              van de website en het verbeteren van de consistentie in de documentatie.
+              Ik maakte bewust tijd vrij voor andere vakken en hield PRTT beperkt tot kleine updates.
+            </p>
+          </div>
+        </section>
+
+        <!-- WEBSITE -->
+        <section id="website" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Website
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Ik besloot om alle beeldsecties in een vaste 3-kolommen grid te plaatsen.
+              Daardoor blijven de pagina’s visueel consistenter en zijn afbeeldingen eenvoudiger
+              met elkaar te vergelijken. Het voorkomt ook dat bepaalde beelden onbedoeld meer nadruk
+              krijgen door een andere lay-out.
+            </p>
+            <p class="mt-3 text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Daarnaast voerde ik nog enkele kleine HTML/CSS-aanpassingen door om de structuur
+              en leesbaarheid te behouden.
+            </p>
+          </div>
+        </section>
+
+        <!-- FIGMA -->
+        <section id="figma" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Figma
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Wanneer ik kort tijd had, paste ik enkele kleine details aan in de mobiele interface.
+              Het ging vooral om snelle correcties en het bijhouden van de lay-out, zonder een volledige
+              nieuwe iteratie uit te werken.
+            </p>
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Hoewel week 12 minder uitgebreid was, hielp het om de documentatiesite strak en consistent te houden.
+              Dit maakt het makkelijker om in week 13 opnieuw grotere stappen te zetten, zonder achteraf veel op te moeten
+              kuisen in de structuur.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE (BUITEN de kaart) -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week11.html" class="uppercase tracking-[0.25em] hover:text-teal-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week13.html" class="uppercase tracking-[0.25em] hover:text-teal-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER (JS inject) -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

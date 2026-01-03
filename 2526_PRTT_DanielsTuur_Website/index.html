@@ -1,0 +1,371 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projectdocumentatie PRTT – Tuur Daniels</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="min-h-screen text-slate-100 font-sans bg-zinc-950">
+
+  <!-- ACHTERGROND + OVERLAY (kleurloos/neutraal, enkel verdonkering + contrast) -->
+  <div class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+       style="background-image: url('public/img/INDEX_BG.jpg');">
+    <!-- diepe neutrale dim -->
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <!-- subtiele extra contrastlaag (geen kleurzweem) -->
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- CENTER CONTAINER -->
+  <div class="min-h-screen flex items-center justify-center px-4 py-10">
+
+    <!-- HOOFDKAART (glassy, neutraal) -->
+    <main class="tilt-card w-full max-w-5xl bg-white/5 border border-white/10 rounded-3xl shadow-2xl backdrop-blur-md px-6 py-8 md:px-10 md:py-12">
+
+      <!-- HEADER -->
+      <header class="flex flex-col md:flex-row md:items-end md:justify-between gap-6 mb-10">
+        <div>
+          <p class="uppercase tracking-[0.35em] text-xs text-zinc-300">
+            Projectdocumentatie PPT1
+          </p>
+          <h1 class="mt-4 text-3xl md:text-4xl lg:text-5xl font-semibold text-zinc-50">
+            PRTT Tuur Daniels
+          </h1>
+          <p class="mt-3 text-sm md:text-base text-zinc-200 max-w-xl leading-relaxed">
+            Kies een week om naar de documentatie te gaan.
+          </p>
+        </div>
+
+        <p class="text-xs md:text-sm tracking-[0.25em] uppercase text-zinc-400 md:text-right">
+          Lost in Tra(i)nslation
+        </p>
+      </header>
+
+      <!-- WEEK MENU -->
+      <nav class="space-y-4">
+
+        <!-- Week 1 (JA) -->
+        <a href="week1.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-emerald-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5
+                  transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-emerald-300">01</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-50" data-nl="Introductie">イントロ</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Eerste low-fidelity wireframes en basisstructuur van de stationsschermen.">
+                最初のワイヤーフレームと駅画面の基本構造を整理した。
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-emerald-300">
+              Week 1 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 2 (ES) -->
+        <a href="week2.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-cyan-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-cyan-300">02</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Low Fidelity">Baja fidelidad</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Wireframes verfijnd op basis van feedback: structuur, volgorde en leesbaarheid.">
+                Ajusté los wireframes con feedback: estructura, orden y legibilidad.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-cyan-300">
+              Week 2 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 3 (FR) -->
+        <a href="week3.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-indigo-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-indigo-300">03</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Mid Fidelity">Moyenne fidélité</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Low-fidelity omgezet naar een eerste mid-fidelity ontwerp (overzichtsscherm).">
+                J’ai créé une première version mid-fi du seul écran d’aperçu.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-indigo-300">
+              Week 3 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 4 (DE) -->
+        <a href="week4.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-violet-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-violet-300">04</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Uitwerking schermen">Ausarbeitung</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Alle schermtypes uitgewerkt in Figma: perron, wagonindeling en mobile scherm.">
+                Ich habe alle Bildschirmtypen in Figma ausgearbeitet.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-violet-300">
+              Week 4 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 5 (IT) -->
+        <a href="week5.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-red-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-red-300">05</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Coderen">Codifica</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Eerste vertaling van Figma naar HTML en CSS, met ChatGPT als startpunt.">
+                Ho iniziato a tradurre i design di Figma in HTML e CSS.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-red-300">
+              Week 5 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 06–08 (PT) -->
+        <a href="week6.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-amber-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-amber-300">06–08</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Verfijning">Refinamento</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Doorontwikkeling in Figma op basis van feedback + verder schrijven aan de website/documentatie.">
+                Aprimorei os ecrãs no Figma e continuei a documentação no site.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-amber-300">
+              Week 6–8 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 9 (SV) -->
+        <a href="week9.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-blue-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-blue-300">09</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Tailwind opstart">Tailwind-start</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Focus verschoof naar de website: Tailwind leren, opzetten en toepassen in de documentatie.">
+                Jag lärde mig Tailwind och byggde vidare på webbplatsens structuur.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-blue-300">
+              Week 9 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 10 (PL) -->
+        <a href="week10.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-fuchsia-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-fuchsia-300">10</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Website concept + mobile start">Koncepcja strony + start mobile</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Website verder uitgewerkt + start met mobiele interface in Figma (layout/huisstijl).">
+                Ułożyłem strukturę strony i zacząłem projekt interfejsu mobilnego.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-fuchsia-300">
+              Week 10 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 11 (EL) -->
+        <a href="week11.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-orange-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-orange-300">11</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Feedback & mobile">Ανατροφοδότηση & mobile</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Feedback op Netlify/GitHub genoteerd + mobile flows verder uitgewerkt en verfijnd.">
+                Κατέγραψα feedback και δούλεψα περαιτέρω στις ροές της εφαρμογής.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-orange-300">
+              Week 11 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 12 (TR) -->
+        <a href="week12.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-teal-400/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-teal-300">12</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Kleine aanpassingen">Küçük düzenlemeler</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Korte week: kleine updates aan HTML/CSS en lichte verfijning aan de mobiele interface.">
+                HTML/CSS’te küçük güncellemeler yaptım ve tutarlılığı artırdım.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-teal-300">
+              Week 12 →
+            </span>
+          </div>
+        </a>
+
+        <!-- Week 13 (AR) -->
+        <a href="week13.html"
+           class="group block rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 md:px-6 md:py-5
+                  hover:border-[#d11a1a]/80 hover:bg-white/8
+                  hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200"
+           data-lang-toggle>
+          <div class="flex items-center gap-4 md:gap-6">
+            <span class="text-[10px] md:text-xs font-semibold tracking-[0.35em] text-zinc-400 group-hover:text-[#d11a1a]">13</span>
+            <div class="flex-1">
+              <h2 class="text-xl md:text-2xl font-semibold text-zinc-100" data-nl="Finaliseren">الإنهاء</h2>
+              <p class="mt-1 text-xs md:text-sm text-zinc-200 leading-relaxed"
+                 data-nl="Laatste afwerking website + verbeteringen in Figma op basis van tests en feedback.">
+                أنهيت الموقع وحسّنت واجهة الهاتف بناءً على اختبار واستخدام.
+              </p>
+            </div>
+            <span class="hidden sm:inline text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-[#d11a1a]">
+              Week 13 →
+            </span>
+          </div>
+        </a>
+
+      </nav>
+
+      <!-- DOWNLOADS EN FIGMA -->
+      <section class="mt-10 grid gap-6 sm:grid-cols-2">
+
+        <a href="public/assets/PRTT_TuurDaniels_ontwerpdocumentatie.pdf"
+           download
+           class="group flex items-center justify-between rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 hover:bg-white/8 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.35em] text-zinc-400 group-hover:text-zinc-200">Download</p>
+            <p class="mt-1 text-sm font-semibold text-zinc-100">Ontwerpdocumentatie (PDF)</p>
+          </div>
+          <span class="text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-zinc-200">↓</span>
+        </a>
+
+        <a href="https://www.figma.com/proto/GLrm1ywAkmddOe4RQitwXY/PROTOTYPING?page-id=135%3A100&node-id=341-1552&p=f&viewport=-839%2C-349%2C0.32&t=11EfqW1oyqSblPoK-1&scaling=scale-down&content-scaling=fixed&starting-point-node-id=341%3A1552"
+           target="_blank"
+           rel="noopener"
+           class="group flex items-center justify-between rounded-2xl border border-white/10 bg-white/5
+                  px-5 py-4 hover:bg-white/8 hover:shadow-lg hover:-translate-y-0.5 transition-all duration-200">
+          <div>
+            <p class="text-[10px] uppercase tracking-[0.35em] text-zinc-400 group-hover:text-zinc-200">Figma</p>
+            <p class="mt-1 text-sm font-semibold text-zinc-100">Mobile prototype</p>
+          </div>
+          <span class="text-xs uppercase tracking-[0.25em] text-zinc-500 group-hover:text-zinc-200">↗</span>
+        </a>
+
+      </section>
+
+      <!-- KORTE INLEIDING -->
+      <section class="mt-10 border-t border-white/10 pt-6">
+        <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-2">
+          Inleiding
+        </h2>
+        <p class="text-sm md:text-base text-zinc-200 leading-relaxed max-w-3xl">
+          Deze website documenteert het ontwerpproces van treinstationsborden en een mobiele interface
+          voor de opdracht <span class="italic">“Lost in Tra(i)nslation”</span> binnen de Professionele
+          Bachelor Grafische en Digitale Media. Per week beschrijf ik mijn stappen, aanpassingen en keuzes
+          in ontwerp en uitwerking.
+        </p>
+
+        <p class="mt-3 text-sm md:text-base text-zinc-200 leading-relaxed max-w-3xl">
+          De inhoud van deze documentatie is gebaseerd op mijn eigen ontwerpbeslissingen, reflecties
+          en proces. Om efficiënt te werken werd de tekstuele uitwerking opgesteld met behulp van ChatGPT,
+          op basis van mijn input en inhoudelijke richtlijnen. De tool werd gebruikt als schrijfhulp,
+          niet als bron van inhoud.
+        </p>
+      </section>
+
+      <!-- FOOTER -->
+      <div data-site-footer></div>
+
+    </main>
+  </div>
+
+  <!-- VERTALING BIJ HOVER -->
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.querySelectorAll("[data-lang-toggle]").forEach((card) => {
+        const textElements = card.querySelectorAll("[data-nl]");
+        textElements.forEach((el) => {
+          el.dataset.foreign = el.textContent.trim();
+        });
+
+        card.addEventListener("mouseenter", () => {
+          textElements.forEach((el) => (el.textContent = el.dataset.nl));
+        });
+
+        card.addEventListener("mouseleave", () => {
+          textElements.forEach((el) => (el.textContent = el.dataset.foreign));
+        });
+      });
+    });
+  </script>
+
+</body>
+</html>

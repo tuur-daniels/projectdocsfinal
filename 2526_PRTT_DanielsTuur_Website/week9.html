@@ -1,0 +1,195 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 9 – Tailwind & Website | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week9_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR (NIET in de kaart) -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-blue-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 09</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Tailwind & Website</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Focusverschuiving naar de documentatiewebsite en het leren toepassen van Tailwind.
+        </p>
+      </div>
+
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-blue-300 transition-colors">Inleiding</a>
+        <a href="#tailwind" class="block text-zinc-300 hover:text-blue-300 transition-colors">Tailwind begrijpen</a>
+        <a href="#implementatie" class="block text-zinc-300 hover:text-blue-300 transition-colors">Implementatie</a>
+        <a href="#resultaat" class="block text-zinc-300 hover:text-blue-300 transition-colors">Resultaat</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-blue-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE (JS inject) -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- FROSTED KAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-blue-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 09</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Tailwind & Website</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 9 verschoof de focus van het ontwerpen van de fysieke treinschermen
+            naar het uitwerken van de HTML-website voor de projectdocumentatie.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-blue-200">
+            <span class="px-2.5 py-1 rounded-full bg-blue-500/10 border border-blue-400/30 uppercase tracking-[0.2em]">
+              Tailwind
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-blue-500/10 border border-blue-400/30 uppercase tracking-[0.2em]">
+              Website
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-blue-500/10 border border-blue-400/30 uppercase tracking-[0.2em]">
+              Documentatie
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Na het ontwerpen van de fysieke treinschermen in Figma verschoof de focus
+              naar het design en de structuur van de HTML-documentatiewebsite. In de lesuren
+              was Tailwind al aan bod gekomen, maar doordat ik nog bezig was met de schermen,
+              kwam ik pas in week 9 toe aan de toepassing ervan.
+            </p>
+          </div>
+        </section>
+
+        <!-- TAILWIND BEGRIJPEN -->
+        <section id="tailwind" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Tailwind begrijpen
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Ik begon met het uitschrijven van prompts naar ChatGPT om beter te begrijpen
+              hoe Tailwind werkte en wat het concrete nut was. In eerste instantie was het
+              verschil met klassieke CSS niet duidelijk, vooral omdat Tailwind ook “CSS-styling”
+              leek, maar dan in classes.
+            </p>
+            <p class="mt-3 text-sm text-zinc-200 leading-relaxed">
+              Na extra research werd duidelijk dat Tailwind vooral hielp om sneller consistente
+              layout en styling op te bouwen, zonder telkens aparte CSS-bestanden te moeten uitbreiden.
+              Daardoor kon ik efficiënter experimenteren met spacing, typografie en componenten.
+            </p>
+          </div>
+        </section>
+
+        <!-- IMPLEMENTATIE -->
+        <section id="implementatie" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Implementatie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Met hulp van ChatGPT implementeerde ik Tailwind in de website. Ik bouwde stap voor stap
+              een basislayout uit met een vaste sidebar, kaarten voor content en consistente typografie.
+              Ook begon ik bewuster te kiezen wanneer ik Tailwind classes gebruikte en wanneer een kleine
+              globale CSS-regel logischer was.
+            </p>
+          </div>
+        </section>
+
+        <!-- RESULTAAT -->
+        <section id="resultaat" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Resultaat
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm text-zinc-200 leading-relaxed">
+              Deze week leverde een meer uitgewerkte HTML-versie van de documentatiewebsite op.
+              Visueel voelde het al aantrekkelijker en consistenter aan, maar het was nog niet het
+              eindresultaat. De basisstructuur stond wel vast, waardoor ik later sneller pagina’s kon
+              aanpassen en uitbreiden.
+            </p>
+            <p class="mt-3 text-sm text-zinc-400 leading-relaxed italic">
+              (Ik heb helaas geen afbeeldingen ter illustratie voor deze week.)
+            </p>
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Week 9 maakte duidelijk dat Tailwind vooral nuttig was om sneller een consistente layout
+              neer te zetten en eenvoudiger te itereren. Zodra ik de logica van utility classes beter begreep,
+              werd het makkelijker om keuzes te maken en structuur aan te brengen in de website.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE (BUITEN de kaart) -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week6.html" class="uppercase tracking-[0.25em] hover:text-blue-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week10.html" class="uppercase tracking-[0.25em] hover:text-blue-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER (JS inject) -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>

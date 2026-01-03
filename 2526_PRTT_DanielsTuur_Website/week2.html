@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="nl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Week 2 – Low Fidelity | Projectdocumentatie PPT1</title>
+
+  <link rel="stylesheet" href="dist/output.css" />
+  <script src="public/js/site.js" defer></script>
+</head>
+
+<body class="week-page bg-zinc-950 text-slate-100">
+
+  <!-- ACHTERGROND + KLEURLOZE OVERLAY -->
+  <div
+    class="fixed inset-0 -z-10 bg-cover bg-center bg-fixed"
+    style="background-image: url('public/img/Week2_BG.jpg');"
+  >
+    <div class="absolute inset-0 bg-zinc-950/75"></div>
+    <div class="absolute inset-0 bg-black/10"></div>
+  </div>
+
+  <!-- LAYOUT -->
+  <div class="min-h-screen flex">
+
+    <!-- SIDEBAR -->
+    <aside class="hidden lg:flex lg:flex-col w-64 border-r border-white/10 bg-black/40 backdrop-blur-md sticky top-0 h-screen px-6 py-8">
+
+      <!-- KLASGROEP (JS inject) -->
+      <p class="text-[11px] uppercase tracking-[0.25em] text-zinc-400 mt-3 mb-6" data-site-identity></p>
+
+      <!-- TERUG NAAR OVERZICHT -->
+      <a href="index.html"
+         class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-cyan-300 transition-colors mb-8">
+        ← Overzicht
+      </a>
+
+      <!-- WEEK INFO -->
+      <div class="mb-8">
+        <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 02</p>
+        <h1 class="mt-2 text-2xl font-semibold text-zinc-50">Low Fidelity</h1>
+        <p class="mt-2 text-xs text-zinc-300 leading-relaxed">
+          Verfijning van de eerste wireframes, meer structuur &amp; meer bruikbare informatie.
+        </p>
+      </div>
+
+      <!-- SECTIE NAV -->
+      <nav class="mt-4 space-y-2 text-sm">
+        <a href="#inleiding" class="block text-zinc-300 hover:text-cyan-300 transition-colors">Inleiding</a>
+        <a href="#aanpassingen" class="block text-zinc-300 hover:text-cyan-300 transition-colors">Belangrijkste aanpassingen</a>
+        <a href="#schermen" class="block text-zinc-300 hover:text-cyan-300 transition-colors">Schermtypes</a>
+        <a href="#reflectie" class="block text-zinc-300 hover:text-cyan-300 transition-colors">Reflectie</a>
+      </nav>
+
+      <!-- WEEKNAVIGATIE (JS inject) -->
+      <div data-weeks-nav></div>
+
+    </aside>
+
+    <!-- RECHTERKOLOM -->
+    <div class="flex-1 flex flex-col px-4 sm:px-6 lg:px-10 py-8 lg:py-12">
+
+      <!-- HOOFDKAART -->
+      <main class="tilt-card max-w-4xl mx-auto bg-white/5 border border-white/10 rounded-3xl backdrop-blur-md px-6 md:px-8 py-8 md:py-10">
+
+        <!-- MOBILE TOPBAR -->
+        <div class="lg:hidden mb-6 flex items-center justify-between">
+          <a href="index.html"
+             class="text-xs uppercase tracking-[0.25em] text-zinc-300 hover:text-cyan-300 transition-colors">
+            ← Overzicht
+          </a>
+          <p class="text-[11px] uppercase tracking-[0.3em] text-zinc-400">Week 02</p>
+        </div>
+
+        <!-- HERO -->
+        <header class="mb-10">
+          <h1 class="text-3xl sm:text-4xl font-semibold text-zinc-50">Low Fidelity</h1>
+          <p class="mt-3 text-sm sm:text-base text-zinc-200 max-w-xl leading-relaxed">
+            In week 2 werden de eerste wireframes verfijnd op basis van feedback en inzichten
+            uit onderzoek. De nadruk lag op een duidelijkere informatiehiërarchie, een logische
+            volgorde en betere ruimteoptimalisatie.
+          </p>
+
+          <div class="mt-4 flex flex-wrap gap-2 text-[11px] text-cyan-200">
+            <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 uppercase tracking-[0.2em]">
+              Wireframes
+            </span>
+            <span class="px-2.5 py-1 rounded-full bg-cyan-500/10 border border-cyan-400/30 uppercase tracking-[0.2em]">
+              Structuur
+            </span>
+          </div>
+        </header>
+
+        <!-- INLEIDING -->
+        <section id="inleiding" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Inleiding
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Tijdens deze week werden alle wireframes kritisch bekeken en herwerkt.
+              Uit onderzoek bleek dat reizigers vooral behoefte hadden aan een duidelijke
+              structuur, consistente plaatsing van informatie en visuele ondersteuning
+              via iconen. Deze inzichten vormden de basis voor alle aanpassingen.
+            </p>
+          </div>
+        </section>
+
+        <!-- BELANGRIJKSTE AANPASSINGEN -->
+        <section id="aanpassingen" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Belangrijkste aanpassingen
+          </h2>
+
+          <div class="grid gap-4 sm:grid-cols-2">
+
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-cyan-300 mb-1">Vertrekscherm</p>
+              <p class="text-sm text-zinc-200">
+                • Tussenstops toegevoegd (belangrijk voor oriëntatie)<br>
+                • Huidig station verwijderd → meer ruimte<br>
+                • Volgorde van info herschikt<br>
+                • Vertragingen naast de vertrektijd geplaatst en visueel benadrukt<br>
+                • QR-code verwijderd (niet nuttig op dit scherm)
+              </p>
+            </div>
+
+            <div class="rounded-2xl border border-white/10 bg-white/5 px-5 py-4">
+              <p class="text-[11px] uppercase tracking-[0.2em] text-cyan-300 mb-1">Perronscherm</p>
+              <p class="text-sm text-zinc-200">
+                • Info-indeling aangepast voor snellere leesbaarheid<br>
+                • QR-code naar rechtsboven verplaatst<br>
+                • Iconen toegevoegd voor anderstalige reizigers<br>
+                • Extra zone voor last-minute updates<br>
+                • Kleine wagonindeling toegevoegd (1e / 2e klasse)
+              </p>
+            </div>
+
+          </div>
+        </section>
+
+        <!-- SCHERMEN -->
+        <section id="schermen" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Extra
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm leading-relaxed text-zinc-200">
+              Ook het wagonindelingsscherm kreeg een update: duidelijke segmentatie,
+              betere spatiëring en een logischer volgpatroon van links naar rechts.
+              Deze verfijningen zorgden voor meer consistentie tussen alle schermen.
+            </p>
+          </div>
+        </section>
+
+        <!-- IMAGES -->
+        <section id="beelden" class="mb-10">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Beelden
+          </h2>
+
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <div class="grid gap-4 sm:grid-cols-3">
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img src="public/img/Week2_IMG.1.jpeg" alt="Low-fidelity iteratie 1" data-lightbox />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Aangepast vertrekscherm met duidelijkere hiërarchie.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img src="public/img/Week2_IMG.2.jpeg" alt="Low-fidelity iteratie 2" data-lightbox />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Perronscherm met herwerkte informatie-indeling en iconen.
+              </figcaption>
+            </figure>
+
+            <figure class="rounded-2xl overflow-hidden border border-white/10 bg-white/5">
+              <div class="thumb">
+                <img src="public/img/Week2_IMG.3.jpeg" alt="Low-fidelity iteratie 3" data-lightbox />
+              </div>
+              <figcaption class="px-4 py-3 text-xs text-zinc-300">
+                Wagonindelingsscherm met verbeterde segmentatie en flow.
+              </figcaption>
+            </figure>
+
+          </div>
+        </section>
+
+        <!-- REFLECTIE -->
+        <section id="reflectie" class="mb-4 md:mb-6">
+          <h2 class="text-sm font-semibold tracking-[0.25em] uppercase text-zinc-300 mb-3">
+            Reflectie
+          </h2>
+          <div class="rounded-2xl border border-white/10 bg-white/5 px-5 sm:px-6 py-5 sm:py-6">
+            <p class="text-sm sm:text-base text-zinc-200 leading-relaxed">
+              Week 2 zorgde ervoor dat de schermen consistenter en gebruiksvriendelijker
+              aanvoelden. De balans tussen tekst en iconen verbeterde en de structuur
+              sloot beter aan bij de noden van de reiziger.
+            </p>
+            <p class="mt-3 text-sm sm:text-base text-zinc-200 leading-relaxed">
+              <span class="italic">Moet nog aangevuld worden:</span> voeg hier later nog toe welke feedback
+              je kreeg op deze versie en welke elementen je zeker wilde meenemen
+              naar de volgende iteratie in week 3.
+            </p>
+          </div>
+        </section>
+
+      </main>
+
+      <!-- ONDERSTE NAVIGATIE (BUITEN KAART) -->
+      <div class="mt-4 w-full max-w-4xl mx-auto flex justify-between items-center text-xs text-zinc-300">
+        <a href="week1.html" class="uppercase tracking-[0.25em] hover:text-cyan-300 transition-colors">
+          ← Vorige week
+        </a>
+        <a href="week3.html" class="uppercase tracking-[0.25em] hover:text-cyan-300 transition-colors">
+          Volgende week →
+        </a>
+      </div>
+
+      <!-- FOOTER (JS inject) -->
+      <div data-site-footer class="w-full max-w-4xl mx-auto border-0"></div>
+
+    </div>
+  </div>
+
+</body>
+</html>
